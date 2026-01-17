@@ -4,7 +4,7 @@ public class Duplicate{
         boolean map[] = new boolean[26];
         StringBuilder sb = new StringBuilder();
         String res = remove(str,0,sb,map);
-        System.out.println(res);
+        System.out.println(res); 
     }
     public static String remove(String str,int index, StringBuilder s,boolean map[]){
         if(index==str.length()){
